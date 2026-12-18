@@ -5,7 +5,7 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?center=true&width=1000&lines=Java+Developer;Python+Developer;Digital+Graphics+Creator)](https://git.io/typing-svg)
 
-<img align="center" alt="GIF" src="https://github.com/sahilrajput2223/sahilrajput2223/blob/main/code.gif" width="100%" height = "100%" />
+<img align="center" alt="GIF" src="https://github.com/sahilrajput-codes/sahilrajput-codes/blob/main/code.gif" width="100%" height = "100%" />
 
 <p align="center">
   <b><i>Let's connect! Find me on the web.</i></b>
@@ -40,7 +40,7 @@ Strong desire to learn and stay current with the latest technologies, including 
 
 ### Profile View:
 
-![Visitor Count](https://profile-counter.glitch.me/{sahilrajput2223}/count.svg)
+![Visitor Count](https://profile-counter.glitch.me/{sahilrajput-codes}/count.svg)
 
 ---
 
@@ -120,9 +120,9 @@ Strong desire to learn and stay current with the latest technologies, including 
 
 <p align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=sahilrajput2223&show_icons=true&theme=tokyonight&line_height=28">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahilrajput2223&langs_count=10&layout=compact">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sahilrajput2223&hide_border=true">
+  <img src="https://github-readme-stats.vercel.app/api?username=sahilrajput-codes&show_icons=true&theme=tokyonight&line_height=28">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahilrajput-codes&langs_count=10&layout=compact">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sahilrajput-codes&hide_border=true">
 
 
 ## 🃏 Joke:
@@ -131,7 +131,7 @@ Strong desire to learn and stay current with the latest technologies, including 
 ![Jokes Card](https://readme-jokes.vercel.app/api)
 
   
-[signal]: https://sahilrajput2223.github.io
+[signal]: https://sahilrajput-codes.github.io
 [hackerrank]: https://www.hackerrank.com/rajputsahil_2204
 [hashnode]: https://hashnode.com/@SahilRajput
 [twitter]: https://twitter.com/Its_SR__
